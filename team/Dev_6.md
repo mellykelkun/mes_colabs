@@ -36,7 +36,7 @@
 | GitHub         | Oui    |
 | Docker         | Oui    |
 | Docker Compose | Oui    |
-| Linux          | oui    |
+| Linux          |        |
 | VS Code        | Non    |
 | Bash           |        |
 | SSH            |        |
